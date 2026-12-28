@@ -1,4 +1,8 @@
 # DevOps Capstone Template
+
+![Build Status](https://github.com/freeman-AI3
+/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 # Final project for account microservice for IBM Devops and Software Engineering Course
 devops-capstone-project
 
